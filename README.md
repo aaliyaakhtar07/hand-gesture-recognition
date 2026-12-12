@@ -14,7 +14,7 @@ This is a real-time hand gesture recognition system built using Google's Teachab
 ## ▶️ How to Run
 1. Download or clone the repo
 2. Open index.html in your browser
-3. Click "Start"
+3. Click "Start Camera"
 ## 🎯 Applications
 - Gesture-based controls
 - Human-computer interaction
